@@ -161,3 +161,20 @@ http://192.168.24.2:48090/api/v1/config/edgex-device-modbus
     }
 ]
 ```
+
+
+
+## 获取指定服务运行状态
+
+`/v1/health/{services}`
+
+请求示例：
+`http://192.168.24.2:48090/api/v1/health/device-virtual`
+
+应答：
+
+```json
+{
+    "device-virtual": true
+}
+```
