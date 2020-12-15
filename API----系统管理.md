@@ -1,16 +1,5 @@
-## 获取系统版本号
 
-请求：
-`
-GET http://192.168.24.2:48090/api/version
-`
-
-应答：
-```json
-{
-    "version": "1.1.0"
-}
-```
+[获取系统版本号](https://github.com/KevinZu/edgex-fuji-docs/wiki/%E8%8E%B7%E5%8F%96%E7%B3%BB%E7%BB%9F%E7%89%88%E6%9C%AC%E5%8F%B7)
 
 
 ## 获取指定服务配置
