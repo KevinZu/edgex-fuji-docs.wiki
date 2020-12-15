@@ -7,4 +7,4 @@
 
 [获取指定服务运行状态](https://github.com/KevinZu/edgex-fuji-docs/wiki/%E8%8E%B7%E5%8F%96%E6%8C%87%E5%AE%9A%E6%9C%8D%E5%8A%A1%E8%BF%90%E8%A1%8C%E7%8A%B6%E6%80%81)
 
-[对指定服务进行stop,start,restart等操作]()
+[对指定服务进行stop,start,restart等操作](https://github.com/KevinZu/edgex-fuji-docs/wiki/%E5%AF%B9%E6%8C%87%E5%AE%9A%E6%9C%8D%E5%8A%A1%E8%BF%9B%E8%A1%8C%E6%93%8D%E4%BD%9C)
