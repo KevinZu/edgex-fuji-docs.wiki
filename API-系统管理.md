@@ -16,14 +16,20 @@ GET http://192.168.24.2:48090/api/version
 ## 获取指定服务配置
 
 请求：
+
 `
 GET /v1/config/{services}
 `
+
 例如，请求URL：
+
 `
 http://192.168.24.2:48090/api/v1/config/edgex-device-modbus
 `
+
+
 应答body:
+
 `
 {
     "configuration": {
@@ -132,3 +138,4 @@ http://192.168.24.2:48090/api/v1/config/edgex-device-modbus
     }
 }
 `
+
