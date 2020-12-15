@@ -1,3 +1,4 @@
+`http://localhost:48090/api`
 
 [获取系统版本号 & ping](https://github.com/KevinZu/edgex-fuji-docs/wiki/%E8%8E%B7%E5%8F%96%E7%B3%BB%E7%BB%9F%E7%89%88%E6%9C%AC%E5%8F%B7)
 
