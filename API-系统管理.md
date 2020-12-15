@@ -6,11 +6,11 @@ GET http://192.168.24.2:48090/api/version
 `
 
 应答：
-`
+```json
 {
     "version": "1.1.0"
 }
-`
+```
 
 
 ## 获取指定服务配置
@@ -30,7 +30,7 @@ http://192.168.24.2:48090/api/v1/config/edgex-device-modbus
 
 应答body:
 
-`
+```json
 {
     "configuration": {
         "edgex-device-modbus": {
@@ -137,5 +137,5 @@ http://192.168.24.2:48090/api/v1/config/edgex-device-modbus
         }
     }
 }
-`
+```
 
