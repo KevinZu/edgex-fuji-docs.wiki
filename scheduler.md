@@ -139,6 +139,7 @@ response:
 
 example:
 req: `http://192.168.24.2:48085/api/v1/interval`
+
 body:
 ```json
 {
@@ -205,6 +206,7 @@ respose:
 
 example:
 req: `GET http://192.168.24.2:48085/api/v1/intervalaction`
+
 response body:
 ```json
 [
@@ -255,6 +257,7 @@ response body:
 
 example:
 req: `POST http://192.168.24.2:48085/api/v1/intervalaction`
+
 body:
 ```json:
 {
@@ -281,6 +284,7 @@ response:
 
 example:
 req: `PUT http://192.168.24.2:48085/api/v1/intervalaction`
+
 body:
 ```json
 {
