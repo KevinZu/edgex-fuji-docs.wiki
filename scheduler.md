@@ -134,9 +134,44 @@ response:
 ]
 ```
 
+### PUT ​/v1​/interval
+##### 更新由提供的对象中的ID或名称标识的时间间隔。首先使用ID，其次使用name进行标识。
 
+example:
+req: `http://192.168.24.2:48085/api/v1/interval`
+body:
+```json
+{
+  "name": "for7s",
+ "start": null,
+  "end": null,
+  "id":"c1e9ed27-1da3-4312-a408-e1e5b39eacc8",
+  "frequency": "PT7S"
+}
+```
 
+response: `true`
 
+### POST ​/v1​/interval
+##### 添加一个新的间隔-名称必须是唯一的。返回未知或未预料到的问题的内部服务错误(HTTP 500)。如果cron表达式字符串没有正确格式化，则抛出DataValidationException (HTTP 409)。
+
+example:
+
+`http://192.168.24.2:48085/api/v1/interval`
+
+request body:
+```json
+{
+  "name": "for5s",
+ "start": null,
+  "end": null,
+  "frequency": "PT5S"
+}
+```
+
+response:
+
+`6e6e46e7-da93-428f-9924-02509ecc0841`
 
 
 
