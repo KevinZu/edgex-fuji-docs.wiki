@@ -173,6 +173,124 @@ response:
 
 `6e6e46e7-da93-428f-9924-02509ecc0841`
 
+### GET ​/v1​/interval​/name​/{name}
+##### 通过名字获取interval
+
+example:
+req: `http://192.168.24.2:48085/api/v1/interval/name/for7s`
+
+respose:
+```json
+{
+    "Timestamps": {
+        "modified": 1608273978156
+    },
+    "id": "c1e9ed27-1da3-4312-a408-e1e5b39eacc8",
+    "name": "for7s",
+    "frequency": "PT7S"
+}
+```
+
+### DELETE /v1​/interval​/name​/{name}
 
 
 
+### GET /v1/intervalaction
+##### 返回所有按ID排序的间隔事件。间隔事件信息包括ID，创建，修改，名称，间隔，目标，协议，httpMethod，地址，端口。
+
+example:
+req: `GET http://192.168.24.2:48085/api/v1/intervalaction`
+response body:
+```json
+[
+    {
+        "id": "50e6b6a6-9a8c-4d2e-a0a7-a28fc74f2cf9",
+        "created": 1607677084907,
+        "modified": 1607677084907,
+        "name": "scrub-pushed-events",
+        "interval": "midnight",
+        "target": "core-data",
+        "protocol": "http",
+        "httpMethod": "DELETE",
+        "address": "edgex-core-data",
+        "port": 48080,
+        "path": "/api/v1/event/scrub"
+    },
+    {
+        "id": "d93cb7fd-35b2-4362-90da-b9456b2134ca",
+        "created": 1607677084909,
+        "modified": 1607677084909,
+        "name": "scrub-aged-events",
+        "interval": "midnight",
+        "target": "core-data",
+        "protocol": "http",
+        "httpMethod": "DELETE",
+        "address": "edgex-core-data",
+        "port": 48080,
+        "path": "/api/v1/event/removeold/age/604800000"
+    },
+    {
+        "id": "bfe36fbc-518c-4327-9678-3165c874731f",
+        "created": 1608275006777,
+        "modified": 1608275006777,
+        "name": "scheduleevent-device-mqtt-01",
+        "interval": "for5s",
+        "target": "edgex-device-mqtt",
+        "protocol": "http",
+        "httpMethod": "GET",
+        "address": "192.168.0.92",
+        "port": 49982,
+        "path": "/api/v1/device/7e583f73-4a06-44fd-b24d-0727e262b764/testping"
+    }
+]
+```
+
+### POST /v1/intervalaction
+##### 为一个给定的、唯一的间隔动作添加一个新的间隔动作。
+
+example:
+req: `POST http://192.168.24.2:48085/api/v1/intervalaction`
+body:
+```json:
+{
+    "name":"scheduleevent-device-mqtt-01",
+    "interval":"for5s",
+    "target":"edgex-device-mqtt",
+    "protocol":"http",
+    "httpMethod":"GET",
+    "address":"192.168.0.92",
+    "port":49982,
+    "path":"/api/v1/device/7e583f73-4a06-44fd-b24d-0727e262b764/testping",
+    "parameters":null
+}
+```
+
+
+response:
+
+`bfe36fbc-518c-4327-9678-3165c874731f`
+
+
+### PUT /v1/intervalaction
+##### 更新
+
+example:
+req: `PUT http://192.168.24.2:48085/api/v1/intervalaction`
+body:
+```json
+{
+    "id":"78d2f88d-6dfd-4c0c-beb5-55841d85fac5",
+    "name":"scheduleevent-device-mqtt-00002",
+    "interval":"for5s",
+    "target":"edgex-device-mqtt",
+    "protocol":"http",
+    "httpMethod":"GET",
+    "address":"192.168.0.92",
+    "port":49982,
+    "path":"/api/v1/device/7e583f73-4a06-44fd-b24d-0727e262b764/testping",
+    "parameters":null
+}
+```
+
+
+response: `true`
