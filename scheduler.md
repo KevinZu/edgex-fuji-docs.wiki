@@ -192,8 +192,13 @@ respose:
 ```
 
 ### DELETE /v1​/interval​/name​/{name}
+（略）
 
+### GET /v1​/interval​/{id}
+（略）
 
+### DELETE /v1​/interval​/{id}
+（略）
 
 ### GET /v1/intervalaction
 ##### 返回所有按ID排序的间隔事件。间隔事件信息包括ID，创建，修改，名称，间隔，目标，协议，httpMethod，地址，端口。
